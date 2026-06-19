@@ -1,0 +1,21 @@
+{
+    "estilo": {
+        "eletronica" : {
+            "artistas" :{
+                "dj pv" : {
+                    "musica": "https://www.youtube.com/watch?v=f9Pzt-4uvSQ",
+                    "sobre" : "dj_pv.txt"
+                }
+
+            }
+        },
+        "gospel" : {
+            "artistas" :{
+                "isadora_pompeo" : {
+                    "musica" :  "https://youtu.be/MF5Vj2X4s3Q?si=9ObZsosajADqBkFX",
+                    "sobre" : "isadora_pompeo.txt"
+                }
+            }
+        }
+    }
+}
